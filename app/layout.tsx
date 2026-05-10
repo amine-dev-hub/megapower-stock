@@ -24,7 +24,7 @@ const jetbrainsMono = JetBrains_Mono({
 });
 
 export const metadata: Metadata = {
-  metadataBase: new URL('https://megapowerstock.tn'),
+  metadataBase: new URL('https://megapower-stock.vercel.app'),
   title: {
     default: 'Mega Power Stock — Distribution B2B de matériel électrique & sécurité électronique | Sousse, Tunisie',
     template: '%s | Mega Power Stock',
@@ -50,7 +50,7 @@ export const metadata: Metadata = {
   openGraph: {
     type: 'website',
     locale: 'fr_FR',
-    url: 'https://megapowerstock.tn',
+    url: 'https://megapower-stock.vercel.app',
     siteName: 'Mega Power Stock',
     title: 'Mega Power Stock — Distribution B2B de matériel électrique & sécurité électronique',
     description:
@@ -87,7 +87,7 @@ export const metadata: Metadata = {
     apple: '/assets/logo.png',
   },
   alternates: {
-    canonical: 'https://megapowerstock.tn',
+    canonical: 'https://megapower-stock.vercel.app',
   },
 };
 
@@ -121,9 +121,9 @@ export default function RootLayout({
               '@context': 'https://schema.org',
               '@type': 'LocalBusiness',
               name: 'Mega Power Stock',
-              image: 'https://megapowerstock.tn/assets/logo.png',
-              '@id': 'https://megapowerstock.tn',
-              url: 'https://megapowerstock.tn',
+              image: 'https://megapower-stock.vercel.app/assets/logo.png',
+              '@id': 'https://megapower-stock.vercel.app',
+              url: 'https://megapower-stock.vercel.app',
               telephone: '+21699919127',
               address: {
                 '@type': 'PostalAddress',

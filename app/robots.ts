@@ -6,6 +6,6 @@ export default function robots(): MetadataRoute.Robots {
       userAgent: '*',
       allow: '/',
     },
-    sitemap: 'https://megapowerstock.tn/sitemap.xml',
+    sitemap: 'https://megapower-stock.vercel.app/sitemap.xml',
   };
 }
